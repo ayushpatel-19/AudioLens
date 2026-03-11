@@ -1,0 +1,7 @@
+openai-whisper==20231117
+transformers==4.43.3
+torch==2.3.1
+torchaudio==2.3.1
+sentencepiece
+protobuf
+ffmpeg-python
